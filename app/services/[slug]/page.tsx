@@ -101,17 +101,21 @@ export default async function ServiceDetailPage({ params }: Params) {
                   {' '}#{COMPANY.license}.
                 </p>
                 <div className="mt-5 flex flex-col gap-3">
-                  <Button size="lg" render={<Link href="/contact" />}>
-                    Get a Free Quote
-                  </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    render={<a href={COMPANY.phoneHref} />}
-                  >
-                    <Phone className="h-4 w-4" />
-                    {COMPANY.phone}
-                  </Button>
+<Link href="/contact">
+  <Button size="lg">
+    Get a Free Quote
+  </Button>
+</Link>
+
+<a href={COMPANY.phoneHref}>
+  <Button
+    size="lg"
+    variant="outline"
+  >
+    <Phone className="h-4 w-4" />
+    {COMPANY.phone}
+  </Button>
+</a>
                 </div>
               </div>
 

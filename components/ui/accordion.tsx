@@ -7,7 +7,9 @@ function Accordion({
   className,
   collapsible,
   ...props
-}: AccordionPrimitive.Root.Props & { collapsible?: boolean }) {
+}: AccordionPrimitive.Root.Props & {
+  collapsible?: boolean
+}) {
   return (
     <AccordionPrimitive.Root
       data-slot="accordion"

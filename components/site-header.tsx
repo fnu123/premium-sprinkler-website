@@ -78,8 +78,10 @@ export function SiteHeader() {
             <Phone className="size-4 text-primary" />
             {COMPANY.phone}
           </a>
-<Link href="/contact" className="hidden sm:inline-flex">
-  <Button>Request Quote</Button>
+<Link href="/contact">
+  <Button className="hidden sm:inline-flex">
+    Request Quote
+  </Button>
 </Link>
           <ThemeToggle />
           <Button
@@ -120,8 +122,10 @@ export function SiteHeader() {
                 <Phone className="size-4 text-primary" />
                 {COMPANY.phone}
               </a>
-<Link href="/contact" className="w-full">
-  <Button className="w-full">Request Quote</Button>
+<Link href="/contact">
+  <Button className="w-full">
+    Request Quote
+  </Button>
 </Link>
             </div>
           </nav>

@@ -17,6 +17,8 @@ import {
 export const COMPANY = {
   name: 'Advanced Sprinkler Repair, Design & Install',
   shortName: 'Advanced Sprinkler',
+  tagline: 'Your Satisfaction is Our Guarantee!',
+  established: 1981,
   owner: 'Dan Newberg',
   license: 'LI0018237',
   phone: '972-881-3335',
@@ -381,4 +383,82 @@ export const FAQS = [
     q: 'What areas do you serve?',
     a: 'We serve Farmersville, McKinney, Allen, Plano, Frisco, Prosper, Anna, Melissa, Princeton, Celina, Fairview, Lucas, and surrounding North Texas communities.',
   },
+]
+
+export const SERVICE_CATEGORIES = [
+  {
+    title: 'Landscape Services',
+    icon: TreePine,
+    items: [
+      'Landscape Installation',
+      'Stone Borders & Retaining Walls',
+      'Outdoor Kitchens',
+      'Patios & Walkways',
+      'Design Services',
+      'Fences',
+      'Fire Features',
+      'Landscape Lighting',
+      'Outdoor Structures',
+      'Sod & Artificial Grass',
+      'Outdoor Living Spaces',
+      'Water Features',
+    ],
+  },
+  {
+    title: 'Irrigation Services',
+    icon: Droplets,
+    items: [
+      'New System Installation',
+      'Irrigation Repairs',
+      'Irrigation Modifications',
+      'Water Conservation',
+      'System Check',
+      'Irrigation Design',
+      'Backflow Certification',
+      'Copper Systems',
+      'Hydraulic Systems',
+    ],
+  },
+  {
+    title: 'Drainage & Grading',
+    icon: Waves,
+    items: [
+      'Drainage Solutions',
+      'Standing Water Correction',
+      'Rough Grading',
+      'Final Grading',
+      'Site Work',
+      'Preparation',
+      'Trenches',
+      'Excavation',
+      'Commercial & Residential',
+    ],
+  },
+]
+
+export const TEAM = [
+  {
+    name: 'Dan Newberg',
+    role: 'Owner, Licensed Irrigator',
+    bio: 'Founder and licensed irrigation professional leading every project with decades of hands-on expertise.',
+  },
+  {
+    name: 'Henry Herber',
+    role: 'Chief Irrigation Technician',
+    bio: 'Lead technician specializing in diagnostics, repairs, and precision system installation.',
+  },
+  {
+    name: 'Angel Ramos',
+    role: 'Landscape Foreman',
+    bio: 'Oversees landscape installation crews, ensuring clean, high-quality results on every job.',
+  },
+]
+
+export const TRUST_SIGNALS = [
+  { label: 'Established 1981', detail: 'Over four decades of trusted service' },
+  { label: 'Licensed Irrigation Professional', detail: `License #${'LI0018237'}` },
+  { label: 'Google Reviews', detail: 'Highly rated by local homeowners' },
+  { label: 'Yelp Reviews', detail: 'Trusted across North Texas' },
+  { label: 'Angi Reviews', detail: 'Verified, top-rated pro' },
+  { label: 'BBB Accredited', detail: 'Committed to customer satisfaction' },
 ]

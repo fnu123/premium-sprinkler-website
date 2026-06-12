@@ -33,7 +33,6 @@ export function Reviews() {
           <p className="text-sm font-semibold uppercase tracking-widest text-primary">
             Customer Reviews
           </p>
-
           <h2 className="mt-3 font-heading text-3xl font-bold text-balance md:text-4xl lg:text-5xl">
             What Our Customers Say
           </h2>
@@ -48,9 +47,7 @@ export function Reviews() {
                 Customer Rating
               </span>
             </div>
-
             <div className="h-12 w-px bg-border" />
-
             <div className="flex flex-col items-center">
               <span className="font-heading text-3xl font-bold text-primary">
                 100+
@@ -59,9 +56,7 @@ export function Reviews() {
                 Satisfied Customers
               </span>
             </div>
-
             <div className="h-12 w-px bg-border" />
-
             <div className="flex flex-col items-center">
               <span className="font-heading text-3xl font-bold text-primary">
                 North Texas
@@ -86,16 +81,12 @@ export function Reviews() {
                 <Stars />
                 <Quote className="size-7 text-primary/20" />
               </div>
-
               <p className="mt-4 flex-1 text-pretty leading-relaxed text-card-foreground">
                 &ldquo;{review.text}&rdquo;
               </p>
-
               <div className="mt-5 border-t border-border pt-4">
                 <p className="font-semibold">{review.name}</p>
-                <p className="text-sm text-muted-foreground">
-                  {review.city}
-                </p>
+                <p className="text-sm text-muted-foreground">{review.city}</p>
               </div>
             </article>
           ))}
@@ -111,7 +102,6 @@ export function Reviews() {
           >
             <ChevronLeft className="size-5" />
           </Button>
-
           <Button
             variant="outline"
             size="icon"
@@ -121,17 +111,16 @@ export function Reviews() {
           >
             <ChevronRight className="size-5" />
           </Button>
-
-          <a
-            href="https://www.google.com/maps"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ml-2"
-          >
-            <Button>
-              Leave a Review
-            </Button>
-          </a>
+<a
+  href="https://www.google.com/maps"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="ml-2"
+>
+  <Button>
+    Leave a Review
+  </Button>
+</a>
         </div>
       </div>
     </section>

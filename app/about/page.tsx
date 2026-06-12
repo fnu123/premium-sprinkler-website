@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Target, Heart, Award, Users, CheckCircle2 } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { Reveal } from '@/components/reveal'
+import { Team } from '@/components/home/team'
 import { CtaBanner } from '@/components/cta-banner'
 import { COMPANY } from '@/lib/site-data'
 
@@ -72,11 +73,14 @@ export default function AboutPage() {
             </h2>
             <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">
               <p>
-                Advanced Sprinkler Repair, Design &amp; Install provides
-                professional irrigation, sprinkler, drainage, and landscaping
-                services throughout North Texas. We focus on quality
-                workmanship, honest recommendations, and long-term customer
-                relationships.
+                Established in {COMPANY.established}, Advanced Sprinkler Repair,
+                Design &amp; Install provides professional irrigation, sprinkler,
+                drainage, and landscaping services throughout North Texas. For
+                over four decades we have focused on quality workmanship, honest
+                recommendations, and long-term customer relationships.
+              </p>
+              <p className="font-medium italic text-primary">
+                &ldquo;{COMPANY.tagline}&rdquo;
               </p>
               <p>
                 Founded and led by {COMPANY.owner}, a licensed irrigation
@@ -93,10 +97,10 @@ export default function AboutPage() {
             <dl className="mt-8 grid grid-cols-3 gap-4">
               <div className="rounded-xl border border-border bg-card p-4 text-center">
                 <dt className="font-heading text-2xl font-bold text-primary">
-                  100+
+                  1981
                 </dt>
                 <dd className="mt-1 text-xs text-muted-foreground">
-                  Happy Customers
+                  Established
                 </dd>
               </div>
               <div className="rounded-xl border border-border bg-card p-4 text-center">
@@ -202,6 +206,8 @@ export default function AboutPage() {
           </Reveal>
         </div>
       </section>
+
+      <Team />
 
       <CtaBanner />
     </>
